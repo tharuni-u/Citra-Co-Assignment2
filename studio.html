@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio | Citra & Co.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="px-6 md:px-12 py-5 flex justify-between items-center">
+    <a href="index.html" class="flex gap-3 items-center">
+        <span class="bg-orange-500 text-white p-3 font-bold">C&</span>
+        <span class="font-serif tracking-widest">CITRA<br>& CO.</span>
+    </a>
+
+    <nav class="flex gap-5 text-xs uppercase">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="studio.html" class="text-orange-500">Studio</a>
+    </nav>
+
+    <button id="bagButton" class="border rounded-full px-4 py-2 text-xs">
+        BAG (<span id="bagCount">0</span>)
+    </button>
+</header>
+
+<section class="bg-orange-50 text-center p-16">
+    <p class="text-orange-500 text-xs tracking-widest">COME VISIT US</p>
+    <h1 class="font-serif text-4xl mt-5">Our Little Studio</h1>
+    <p class="text-gray-500 mt-5">
+        Discover handmade ceramics and creative moments.
+    </p>
+</section>
+
+<section class="p-8 md:p-16 grid md:grid-cols-2 gap-12">
+
+    <div>
+        <h2 class="font-serif text-3xl">VISIT OUR STUDIO</h2>
+
+        <p class="text-gray-500 mt-5 leading-8">
+            Come by for tea, browse our handmade ceramics,
+            and experience the beauty of slow living.
+        </p>
+
+        <div class="mt-8 space-y-4">
+            <p><strong>Opening Days:</strong> Thursday – Sunday</p>
+            <p><strong>Opening Hours:</strong> 10 AM – 6 PM</p>
+            <p><strong>Experience:</strong> Handmade pottery and creative sessions</p>
+        </div>
+
+        <div class="bg-orange-50 p-6 mt-8">
+            <h3 class="font-serif text-xl">A Creative Experience</h3>
+            <p class="text-sm text-gray-500 mt-3">
+                Explore handmade objects and enjoy a peaceful
+                creative experience at our studio.
+            </p>
+        </div>
+    </div>
+
+    <!-- BOOKING FORM -->
+    <div class="border p-7 shadow-sm">
+
+        <h2 class="font-serif text-2xl">BOOK A VISIT</h2>
+        <p class="text-sm text-gray-500 mt-2">
+            Reserve your studio experience.
+        </p>
+
+        <form id="bookingForm" class="mt-7 space-y-4">
+
+            <div>
+                <label class="text-sm">Full Name</label>
+                <input id="visitorName" type="text"
+                    placeholder="Enter your name"
+                    class="border p-3 w-full mt-2" required>
+            </div>
+
+            <div>
+                <label class="text-sm">Email Address</label>
+                <input id="visitorEmail" type="email"
+                    placeholder="Enter your email"
+                    class="border p-3 w-full mt-2" required>
+            </div>
+
+            <div>
+                <label class="text-sm">Visit Date</label>
+                <input id="visitDate" type="date"
+                    class="border p-3 w-full mt-2" required>
+            </div>
+
+            <div>
+                <label class="text-sm">Number of Guests</label>
+                <select id="guestCount" class="border p-3 w-full mt-2">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="text-sm">Preferred Time</label>
+                <select id="visitTime" class="border p-3 w-full mt-2">
+                    <option value="10:00 AM">10:00 AM</option>
+                    <option value="12:00 PM">12:00 PM</option>
+                    <option value="2:00 PM">2:00 PM</option>
+                    <option value="4:00 PM">4:00 PM</option>
+                </select>
+            </div>
+
+            <button type="submit"
+                class="bg-orange-500 text-white p-4 w-full">
+                CONFIRM BOOKING
+            </button>
+
+            <p id="bookingMessage" class="text-sm text-center"></p>
+
+        </form>
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="bg-gray-100 p-8 md:p-16">
+
+    <h2 class="font-serif text-3xl text-center mb-10">
+        FREQUENTLY ASKED QUESTIONS
+    </h2>
+
+    <div class="max-w-2xl mx-auto space-y-4">
+
+        <details class="bg-white p-5">
+            <summary class="cursor-pointer font-semibold">
+                Do I need to book before visiting?
+            </summary>
+            <p class="text-sm text-gray-500 mt-3">
+                Yes, we recommend booking your visit in advance.
+            </p>
+        </details>
+
+        <details class="bg-white p-5">
+            <summary class="cursor-pointer font-semibold">
+                Can I bring a friend?
+            </summary>
+            <p class="text-sm text-gray-500 mt-3">
+                Yes, you can select the number of guests in the booking form.
+            </p>
+        </details>
+
+        <details class="bg-white p-5">
+            <summary class="cursor-pointer font-semibold">
+                What are your opening hours?
+            </summary>
+            <p class="text-sm text-gray-500 mt-3">
+                Thursday to Sunday, 10 AM to 6 PM.
+            </p>
+        </details>
+
+        <details class="bg-white p-5">
+            <summary class="cursor-pointer font-semibold">
+                Can I buy products at the studio?
+            </summary>
+            <p class="text-sm text-gray-500 mt-3">
+                Yes, you can explore our handmade collection.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+
+<footer class="p-8 text-center text-xs text-gray-500">
+    © 2026 CITRA & CO. — HANDMADE WITH WARMTH
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/studio.js"></script>
+
+</body>
+</html>

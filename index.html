@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citra & Co. | Calm Homes</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        citrus: '#F58A32',
+                        mist: '#EEF1F2',
+                        sand: '#F4F0EA',
+                        ink: '#292725'
+                    },
+                    fontFamily: {
+                        serif: ['Georgia', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white text-ink">
+
+    <!-- HEADER -->
+    <header class="px-6 md:px-12 py-5 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-3">
+            <span class="bg-citrus text-white p-3 font-bold">C&</span>
+            <span class="font-serif tracking-widest">CITRA<br>& CO.</span>
+        </a>
+
+        <nav class="hidden md:flex gap-7 text-xs uppercase tracking-widest">
+            <a href="index.html" class="text-citrus">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="shop.html">Collections</a>
+            <a href="#journal">Journal</a>
+            <a href="#about">About</a>
+            <a href="studio.html">Studio</a>
+        </nav>
+
+        <div class="flex gap-3 items-center">
+            <a href="studio.html" class="text-xs hidden sm:block">BOOK A VISIT</a>
+            <button id="bagButton" class="border border-citrus rounded-full px-4 py-2 text-xs">
+                BAG (<span id="bagCount">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="px-6 md:px-12 py-8">
+        <h1 class="font-serif text-3xl md:text-4xl tracking-wider">
+            SUNLIT OBJECTS & ELEMENTS
+            <span class="block text-citrus">FOR CALM HOMES</span>
+        </h1>
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="bg-sand px-6 md:px-12 py-14 grid md:grid-cols-2 gap-8 items-center">
+
+        <div>
+            <p id="greeting" class="text-xs text-citrus tracking-widest mb-5">
+                GOOD DAY · AUTUMN EDIT 2026
+            </p>
+
+            <h2 class="font-serif text-2xl tracking-widest mb-5">
+                OUR SIGNATURE COLLECTION
+            </h2>
+
+            <div class="flex gap-3 mb-5">
+                <button class="finish w-5 h-5 rounded-full bg-white border-2 border-citrus" data-color="white"></button>
+                <button class="finish w-5 h-5 rounded-full bg-orange-200" data-color="peach"></button>
+                <button class="finish w-5 h-5 rounded-full bg-orange-400" data-color="orange"></button>
+            </div>
+
+            <p class="text-sm text-gray-600 leading-7 mb-6">
+                Each vessel is thrown by hand in small batches,
+                glazed in soft mineral whites and peach clay.
+                Pair them with seasonal stems for an effortless still life.
+            </p>
+
+            <a href="shop.html"
+               class="inline-block bg-citrus text-white px-8 py-4 text-xs tracking-widest">
+                SHOP NOW
+            </a>
+        </div>
+
+        <div class="hero-art">
+            <div id="heroVase" class="vase"></div>
+            <div class="plant">🌿</div>
+            <div class="orange">🍊 🍊</div>
+        </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="grid grid-cols-2 md:grid-cols-4 text-center py-10 gap-5">
+        <div>
+            <h2 class="text-citrus text-3xl font-serif">12k+</h2>
+            <p class="text-xs tracking-widest">HAPPY HOMES</p>
+        </div>
+        <div>
+            <h2 class="text-citrus text-3xl font-serif">340</h2>
+            <p class="text-xs tracking-widest">HANDMADE PIECES</p>
+        </div>
+        <div>
+            <h2 class="text-citrus text-3xl font-serif">100%</h2>
+            <p class="text-xs tracking-widest">HANDMADE</p>
+        </div>
+        <div>
+            <h2 class="text-citrus text-3xl font-serif">30d</h2>
+            <p class="text-xs tracking-widest">EASY RETURNS</p>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="grid md:grid-cols-3">
+        <div class="bg-mist p-10 text-center">
+            <div class="text-7xl">🍊</div>
+            <h3 class="font-serif text-xl mt-5">Citrus Collection</h3>
+        </div>
+
+        <div class="p-10 text-center">
+            <h3 class="text-citrus font-serif text-xl">SMALL RITUALS</h3>
+            <p class="text-sm text-gray-500 mt-5">
+                Tableware, candles and trinket dishes for slow mornings.
+            </p>
+            <a href="shop.html?cat=tableware" class="text-citrus text-xs mt-5 inline-block">
+                EXPLORE COLLECTION →
+            </a>
+        </div>
+
+        <div class="bg-citrus p-10 text-center text-white">
+            <div class="text-7xl">🍊</div>
+            <h3 class="font-serif text-xl mt-5">FRESH PICKS</h3>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="px-6 md:px-12 py-16 grid md:grid-cols-2 gap-10">
+        <div>
+            <h2 class="font-serif text-2xl">
+                CRAFTED SLOWLY,
+                <span class="text-citrus">DELIVERED WARMLY</span>
+            </h2>
+            <p class="text-sm text-gray-500 mt-5 leading-7">
+                Every order is wrapped in recycled paper and
+                dried orange peel — a small, fragrant hello from our studio.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+            <div class="border p-5 text-center">
+                <p class="text-citrus">FREE</p>
+                <p class="text-xs">SHIPPING</p>
+            </div>
+            <div class="border p-5 text-center">
+                <p class="text-citrus">100%</p>
+                <p class="text-xs">HANDMADE</p>
+            </div>
+            <div class="border p-5 text-center">
+                <p class="text-citrus">30d</p>
+                <p class="text-xs">RETURNS</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section id="journal" class="bg-sand p-10 md:p-16">
+        <h2 class="font-serif text-2xl">DESIGNING FOR STILLNESS</h2>
+        <p class="text-sm text-gray-600 mt-4">
+            Discover simple ways to create a peaceful home.
+        </p>
+        <button id="readMore" class="text-citrus text-xs mt-5">
+            READ MORE +
+        </button>
+        <p id="extraTips" class="hidden mt-5 text-sm">
+            Choose natural materials. Use soft colours.
+            Add handmade objects to your home.
+        </p>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="p-10 md:p-16 flex flex-wrap justify-between items-center gap-5">
+        <div>
+            <h2 class="font-serif text-2xl text-citrus">VISIT OUR STUDIO</h2>
+            <p class="text-sm mt-3">OPEN THU – SUN · 10AM – 6PM</p>
+            <p class="text-sm text-gray-500 mt-3">
+                Come by for tea and browse our handmade ceramics.
+            </p>
+        </div>
+        <a href="studio.html" class="bg-citrus text-white px-8 py-4 text-xs">
+            BOOK A VISIT
+        </a>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="bg-mist p-10 text-center">
+        <h2 class="font-serif text-2xl">THE CITRA LETTER</h2>
+        <p class="text-sm mt-3">Seasonal notes, once a month.</p>
+
+        <form id="newsletterForm" class="mt-5 flex justify-center gap-2">
+            <input id="email" type="email" placeholder="Your email"
+                   class="p-3 border w-64">
+            <button class="bg-citrus text-white px-6">JOIN</button>
+        </form>
+
+        <p id="newsletterMessage" class="text-sm mt-3"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t p-6 flex flex-wrap justify-between text-xs text-gray-500">
+        <p>© <span id="year"></span> CITRA & CO. — HANDMADE WITH WARMTH</p>
+        <div class="flex gap-5">
+            <a href="shop.html">SHOP</a>
+            <a href="studio.html">STUDIO</a>
+            <a href="#journal">JOURNAL</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>

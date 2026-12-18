@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Citra & Co.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="px-6 md:px-12 py-5 flex justify-between items-center">
+    <a href="index.html" class="flex gap-3 items-center">
+        <span class="bg-orange-500 text-white p-3 font-bold">C&</span>
+        <span class="font-serif tracking-widest">CITRA<br>& CO.</span>
+    </a>
+
+    <nav class="flex gap-5 text-xs uppercase">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="text-orange-500">Shop</a>
+        <a href="studio.html">Studio</a>
+    </nav>
+
+    <button id="bagButton" class="border rounded-full px-4 py-2 text-xs">
+        BAG (<span id="bagCount">0</span>)
+    </button>
+</header>
+
+<section class="bg-orange-50 p-12 text-center">
+    <p class="text-orange-500 text-xs tracking-widest">OUR COLLECTION</p>
+    <h1 class="font-serif text-4xl mt-4">Shop Handmade Objects</h1>
+    <p class="text-gray-500 mt-4">Beautiful objects for peaceful homes.</p>
+</section>
+
+<section class="p-6 md:p-12">
+
+    <div class="flex flex-wrap gap-4 justify-between mb-8">
+
+        <input id="searchInput" type="search"
+            placeholder="Search products..."
+            class="border p-3 flex-1 min-w-48">
+
+        <select id="categoryFilter" class="border p-3">
+            <option value="all">All Categories</option>
+            <option value="vase">Vases</option>
+            <option value="tableware">Tableware</option>
+            <option value="decor">Decor</option>
+            <option value="candle">Candles</option>
+        </select>
+
+        <select id="sortSelect" class="border p-3">
+            <option value="default">Sort by</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+        </select>
+
+    </div>
+
+    <div class="flex justify-between mb-6">
+        <h2 class="font-serif text-2xl">Our Products</h2>
+        <p id="productCount" class="text-sm text-gray-500"></p>
+    </div>
+
+    <div id="productGrid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    </div>
+
+    <p id="noProducts" class="hidden text-center py-12">
+        No products found.
+    </p>
+
+</section>
+
+<!-- QUICK VIEW -->
+<div id="quickView"
+    class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-5">
+
+    <div class="bg-white p-8 max-w-md w-full relative">
+        <button id="closeQuickView"
+            class="absolute top-3 right-4 text-2xl">×</button>
+
+        <div id="quickContent"></div>
+    </div>
+
+</div>
+
+<footer class="bg-gray-100 p-8 text-center text-xs text-gray-500">
+    © 2026 CITRA & CO. — HANDMADE WITH WARMTH
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/shop.js"></script>
+
+</body>
+</html>

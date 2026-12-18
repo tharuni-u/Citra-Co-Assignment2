@@ -1,0 +1,97 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #292725;
+}
+
+button, a {
+    cursor: pointer;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.hero-art {
+    min-height: 300px;
+    background: #eeeae4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.vase {
+    width: 130px;
+    height: 160px;
+    background: white;
+    border-radius: 45% 45% 35% 35%;
+    box-shadow: 0 15px 30px #0002;
+    transition: 0.4s;
+}
+
+.plant {
+    position: absolute;
+    top: 25px;
+    font-size: 90px;
+}
+
+.orange {
+    position: absolute;
+    bottom: 30px;
+    right: 15%;
+    font-size: 35px;
+}
+
+.finish {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.finish:hover {
+    transform: scale(1.2);
+}
+
+.finish.active {
+    outline: 2px solid #f58a32;
+    outline-offset: 3px;
+}
+
+section {
+    transition: opacity 0.4s ease;
+}
+
+input {
+    outline: none;
+}
+
+input:focus {
+    border-color: #f58a32;
+}
+
+footer a:hover {
+    color: #f58a32;
+}
+
+@media(max-width: 600px) {
+    .hero-art {
+        min-height: 250px;
+    }
+
+    .vase {
+        width: 100px;
+        height: 130px;
+    }
+}
